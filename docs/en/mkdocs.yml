@@ -125,6 +125,7 @@ nav:
       - tutorial/security/oauth2-jwt.md
     - tutorial/middleware.md
     - tutorial/cors.md
+    - tutorial/rate-limit.md
     - tutorial/sql-databases.md
     - tutorial/bigger-applications.md
     - tutorial/stream-json-lines.md

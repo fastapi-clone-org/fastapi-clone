@@ -254,3 +254,34 @@ class FastAPIDeprecationWarning(UserWarning):
     A custom deprecation warning as DeprecationWarning is ignored
     Ref: https://sethmlarson.dev/deprecations-via-warnings-dont-work-for-python-libraries
     """
+
+
+class RateLimitExceeded(HTTPException):
+    """
+    Raised when a client exceeds the configured HTTP rate limit.
+
+    The default exception handler returns HTTP 429 with
+    `{"detail": "Rate limit exceeded"}` and the standard rate-limit headers.
+    """
+
+    def __init__(
+        self,
+        retry_after: int,
+        *,
+        limit: int,
+        remaining: int = 0,
+        reset: int,
+        detail: Any = "Rate limit exceeded",
+    ) -> None:
+        retry_after = max(1, int(retry_after))
+        headers = {
+            "Retry-After": str(retry_after),
+            "X-RateLimit-Limit": str(limit),
+            "X-RateLimit-Remaining": str(remaining),
+            "X-RateLimit-Reset": str(reset),
+        }
+        super().__init__(status_code=429, detail=detail, headers=headers)
+        self.retry_after = retry_after
+        self.limit = limit
+        self.remaining = remaining
+        self.reset = reset
