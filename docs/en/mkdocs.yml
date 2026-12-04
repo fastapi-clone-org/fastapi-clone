@@ -107,6 +107,7 @@ nav:
     - tutorial/request-files.md
     - tutorial/request-forms-and-files.md
     - tutorial/handling-errors.md
+    - tutorial/problem-details.md
     - tutorial/path-operation-configuration.md
     - tutorial/encoder.md
     - tutorial/body-updates.md
@@ -154,6 +155,7 @@ nav:
     - advanced/using-request-directly.md
     - advanced/dataclasses.md
     - advanced/middleware.md
+    - advanced/problem-details.md
     - advanced/sub-applications.md
     - advanced/behind-a-proxy.md
     - advanced/templates.md
@@ -213,6 +215,7 @@ nav:
   - reference/responses.md
   - reference/sse.md
   - reference/middleware.md
+  - reference/problem-details.md
   - "":
     - reference/openapi/index.md
     - reference/openapi/docs.md
