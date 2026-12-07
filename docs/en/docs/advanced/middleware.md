@@ -85,6 +85,10 @@ The following arguments are supported:
 * `minimum_size` - Do not GZip responses that are smaller than this minimum size in bytes. Defaults to `500`.
 * `compresslevel` - Used during GZip compression. It is an integer ranging from 1 to 9. Defaults to `9`. Lower value results in faster compression but larger file sizes, while higher value results in slower compression but smaller file sizes.
 
+## `MaintenanceMiddleware` { #maintenancemiddleware }
+
+Returns `503` with `{"detail": "Service unavailable"}` and `Retry-After` when `enabled=True`. See [Maintenance](maintenance.md).
+
 ## Other middlewares { #other-middlewares }
 
 There are many other ASGI middlewares.

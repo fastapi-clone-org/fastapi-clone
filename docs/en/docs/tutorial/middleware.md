@@ -88,6 +88,10 @@ This results in the following execution order:
 
 This stacking behavior ensures that middlewares are executed in a predictable and controllable order.
 
+## Maintenance { #maintenance }
+
+You can add `MaintenanceMiddleware` so the app returns `503` while you deploy. Read more in [Maintenance](maintenance.md).
+
 ## Other middlewares { #other-middlewares }
 
 You can later read more about other middlewares in the [Advanced User Guide: Advanced Middleware](../advanced/middleware.md).
