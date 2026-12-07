@@ -85,6 +85,28 @@ The following arguments are supported:
 * `minimum_size` - Do not GZip responses that are smaller than this minimum size in bytes. Defaults to `500`.
 * `compresslevel` - Used during GZip compression. It is an integer ranging from 1 to 9. Defaults to `9`. Lower value results in faster compression but larger file sizes, while higher value results in slower compression but smaller file sizes.
 
+## `AccessLogMiddleware` { #accesslogmiddleware }
+
+Writes one JSON access log line per HTTP request.
+
+Read more in the [FastAPI docs for Access Log](../tutorial/access-log.md).
+
+```Python
+from fastapi import FastAPI
+from fastapi.middleware.access_log import AccessLogMiddleware
+
+app = FastAPI()
+app.add_middleware(
+    AccessLogMiddleware,
+    exclude_paths=["/openapi.json", "/docs", "/redoc"],
+)
+```
+
+The following arguments are supported:
+
+* `exclude_paths` - Paths that should not produce a log line.
+* `sink` - Optional callable that receives each log record. Defaults to the FastAPI logger.
+
 ## Other middlewares { #other-middlewares }
 
 There are many other ASGI middlewares.
