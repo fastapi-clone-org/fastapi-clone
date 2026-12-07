@@ -125,6 +125,8 @@ nav:
       - tutorial/security/oauth2-jwt.md
     - tutorial/middleware.md
     - tutorial/trace-context.md
+    - tutorial/tracestate.md
+    - tutorial/trace-ids.md
     - tutorial/cors.md
     - tutorial/sql-databases.md
     - tutorial/bigger-applications.md
@@ -156,6 +158,7 @@ nav:
     - advanced/dataclasses.md
     - advanced/middleware.md
     - advanced/trace-context.md
+    - advanced/tracestate.md
     - advanced/sub-applications.md
     - advanced/behind-a-proxy.md
     - advanced/templates.md
@@ -199,6 +202,7 @@ nav:
     - how-to/testing-database.md
     - how-to/authentication-error-status-code.md
     - how-to/trace-context.md
+    - how-to/tracestate.md
 - "":
   - reference/index.md
   - reference/fastapi.md
@@ -217,6 +221,8 @@ nav:
   - reference/sse.md
   - reference/middleware.md
   - reference/trace-context.md
+  - reference/tracestate.md
+  - reference/trace-ids.md
   - "":
     - reference/openapi/index.md
     - reference/openapi/docs.md
