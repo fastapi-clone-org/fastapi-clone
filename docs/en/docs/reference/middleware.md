@@ -35,3 +35,12 @@ It can be imported from `fastapi`:
 ```python
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 ```
+
+::: fastapi.middleware.max_body_size.MaxBodySizeMiddleware
+
+It can be imported from `fastapi`:
+
+```python
+from fastapi.middleware.max_body_size import MaxBodySizeMiddleware
+```
+

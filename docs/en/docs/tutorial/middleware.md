@@ -88,6 +88,10 @@ This results in the following execution order:
 
 This stacking behavior ensures that middlewares are executed in a predictable and controllable order.
 
+## Max body size { #max-body-size }
+
+You can add `MaxBodySizeMiddleware` so oversized request bodies return `413`. Read more in [Max Body Size](max-body-size.md).
+
 ## Other middlewares { #other-middlewares }
 
 You can later read more about other middlewares in the [Advanced User Guide: Advanced Middleware](../advanced/middleware.md).

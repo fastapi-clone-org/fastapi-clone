@@ -85,6 +85,10 @@ The following arguments are supported:
 * `minimum_size` - Do not GZip responses that are smaller than this minimum size in bytes. Defaults to `500`.
 * `compresslevel` - Used during GZip compression. It is an integer ranging from 1 to 9. Defaults to `9`. Lower value results in faster compression but larger file sizes, while higher value results in slower compression but smaller file sizes.
 
+## `MaxBodySizeMiddleware` { #maxbodysizemiddleware }
+
+Rejects request bodies larger than a limit (default 1 MiB) with HTTP 413. See [Max Body Size](max-body-size.md).
+
 ## Other middlewares { #other-middlewares }
 
 There are many other ASGI middlewares.
