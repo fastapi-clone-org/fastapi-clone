@@ -88,6 +88,10 @@ This results in the following execution order:
 
 This stacking behavior ensures that middlewares are executed in a predictable and controllable order.
 
+## Server-Timing { #server-timing }
+
+You can add `ServerTimingMiddleware` so every response includes a `Server-Timing` duration metric. Read more in [Server Timing](server-timing.md).
+
 ## Other middlewares { #other-middlewares }
 
 You can later read more about other middlewares in the [Advanced User Guide: Advanced Middleware](../advanced/middleware.md).
