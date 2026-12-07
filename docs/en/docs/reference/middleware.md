@@ -35,3 +35,11 @@ It can be imported from `fastapi`:
 ```python
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 ```
+
+::: fastapi.middleware.trace_context.TraceContextMiddleware
+
+It can be imported from `fastapi`:
+
+```python
+from fastapi.middleware.trace_context import TraceContextMiddleware
+```
