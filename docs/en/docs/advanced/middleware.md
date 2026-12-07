@@ -85,6 +85,10 @@ The following arguments are supported:
 * `minimum_size` - Do not GZip responses that are smaller than this minimum size in bytes. Defaults to `500`.
 * `compresslevel` - Used during GZip compression. It is an integer ranging from 1 to 9. Defaults to `9`. Lower value results in faster compression but larger file sizes, while higher value results in slower compression but smaller file sizes.
 
+## `CacheControlMiddleware` { #cachecontrolmiddleware }
+
+Adds `Cache-Control` for GET (`public, max-age=60` by default) and `no-store` for mutating methods. It also sets `Date`, `Vary: Accept`, and `X-Cache-Status`. See [Cache Control](cache-control.md).
+
 ## Other middlewares { #other-middlewares }
 
 There are many other ASGI middlewares.

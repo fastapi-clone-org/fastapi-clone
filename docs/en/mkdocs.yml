@@ -124,6 +124,8 @@ nav:
       - tutorial/security/simple-oauth2.md
       - tutorial/security/oauth2-jwt.md
     - tutorial/middleware.md
+    - tutorial/cache-control.md
+    - tutorial/http-date.md
     - tutorial/cors.md
     - tutorial/sql-databases.md
     - tutorial/bigger-applications.md
@@ -154,6 +156,8 @@ nav:
     - advanced/using-request-directly.md
     - advanced/dataclasses.md
     - advanced/middleware.md
+    - advanced/cache-control.md
+    - advanced/vary.md
     - advanced/sub-applications.md
     - advanced/behind-a-proxy.md
     - advanced/templates.md
@@ -196,6 +200,7 @@ nav:
     - how-to/configure-swagger-ui.md
     - how-to/testing-database.md
     - how-to/authentication-error-status-code.md
+    - how-to/cache-control.md
 - "":
   - reference/index.md
   - reference/fastapi.md
@@ -213,6 +218,10 @@ nav:
   - reference/responses.md
   - reference/sse.md
   - reference/middleware.md
+  - reference/cache-control.md
+  - reference/http-date.md
+  - reference/vary.md
+  - reference/cache-status.md
   - "":
     - reference/openapi/index.md
     - reference/openapi/docs.md
