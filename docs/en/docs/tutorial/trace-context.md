@@ -35,3 +35,7 @@ Path operations can read the chosen value:
 Every HTTP response includes `traceparent` set to that same value, including 404 responses.
 
 {* ../../docs_src/trace_context/tutorial002_py310.py hl[5,10] *}
+
+## Identifiers and tracestate { #identifiers-and-tracestate }
+
+The same middleware also sets `request.state.trace_id`, `request.state.span_id`, and optional `tracestate`. Read more in [Trace State](tracestate.md) and [Trace IDs](trace-ids.md).
