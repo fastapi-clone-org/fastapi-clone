@@ -35,3 +35,12 @@ It can be imported from `fastapi`:
 ```python
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 ```
+
+::: fastapi.middleware.maintenance.MaintenanceMiddleware
+
+It can be imported from `fastapi`:
+
+```python
+from fastapi.middleware.maintenance import MaintenanceMiddleware
+```
+
