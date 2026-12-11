@@ -85,6 +85,32 @@ The following arguments are supported:
 * `minimum_size` - Do not GZip responses that are smaller than this minimum size in bytes. Defaults to `500`.
 * `compresslevel` - Used during GZip compression. It is an integer ranging from 1 to 9. Defaults to `9`. Lower value results in faster compression but larger file sizes, while higher value results in slower compression but smaller file sizes.
 
+## `RateLimitMiddleware` { #ratelimitmiddleware }
+
+Limits how many HTTP requests a client can make in a fixed window.
+
+Read more in the [FastAPI docs for Rate Limiting](../tutorial/rate-limit.md).
+
+```Python
+from fastapi import FastAPI
+from fastapi.middleware.rate_limit import RateLimitMiddleware
+
+app = FastAPI()
+
+app.add_middleware(
+    RateLimitMiddleware,
+    requests=60,
+    window_seconds=60,
+    exclude_paths=["/openapi.json", "/docs", "/redoc"],
+)
+```
+
+The following arguments are supported:
+
+* `requests` - Maximum counted requests per client key per window. Defaults to `60`.
+* `window_seconds` - Fixed window length in seconds. Defaults to `60`.
+* `exclude_paths` - Paths that skip counting, 429 responses, and rate-limit headers.
+
 ## Other middlewares { #other-middlewares }
 
 There are many other ASGI middlewares.

@@ -35,3 +35,11 @@ It can be imported from `fastapi`:
 ```python
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 ```
+
+::: fastapi.middleware.rate_limit.RateLimitMiddleware
+
+It can be imported from `fastapi`:
+
+```python
+from fastapi.middleware.rate_limit import RateLimitMiddleware
+```
