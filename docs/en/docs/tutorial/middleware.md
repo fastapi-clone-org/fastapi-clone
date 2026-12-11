@@ -88,6 +88,10 @@ This results in the following execution order:
 
 This stacking behavior ensures that middlewares are executed in a predictable and controllable order.
 
+## Cache-Control { #cache-control }
+
+You can add `CacheControlMiddleware` so GET responses include `Cache-Control: public, max-age=60`. Read more in [Cache Control](cache-control.md).
+
 ## Other middlewares { #other-middlewares }
 
 You can later read more about other middlewares in the [Advanced User Guide: Advanced Middleware](../advanced/middleware.md).

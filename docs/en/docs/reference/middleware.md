@@ -35,3 +35,12 @@ It can be imported from `fastapi`:
 ```python
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 ```
+
+::: fastapi.middleware.cache_control.CacheControlMiddleware
+
+It can be imported from `fastapi`:
+
+```python
+from fastapi.middleware.cache_control import CacheControlMiddleware
+```
+
