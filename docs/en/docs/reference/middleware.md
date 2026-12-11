@@ -35,3 +35,12 @@ It can be imported from `fastapi`:
 ```python
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 ```
+
+::: fastapi.middleware.server_timing.ServerTimingMiddleware
+
+It can be imported from `fastapi`:
+
+```python
+from fastapi.middleware.server_timing import ServerTimingMiddleware
+```
+
