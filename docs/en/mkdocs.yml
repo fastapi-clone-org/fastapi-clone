@@ -124,6 +124,7 @@ nav:
       - tutorial/security/simple-oauth2.md
       - tutorial/security/oauth2-jwt.md
     - tutorial/middleware.md
+    - tutorial/access-log.md
     - tutorial/cors.md
     - tutorial/sql-databases.md
     - tutorial/bigger-applications.md
@@ -154,6 +155,7 @@ nav:
     - advanced/using-request-directly.md
     - advanced/dataclasses.md
     - advanced/middleware.md
+    - advanced/access-log.md
     - advanced/sub-applications.md
     - advanced/behind-a-proxy.md
     - advanced/templates.md
@@ -213,6 +215,7 @@ nav:
   - reference/responses.md
   - reference/sse.md
   - reference/middleware.md
+  - reference/access-log.md
   - "":
     - reference/openapi/index.md
     - reference/openapi/docs.md

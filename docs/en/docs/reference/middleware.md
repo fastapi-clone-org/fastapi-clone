@@ -35,3 +35,11 @@ It can be imported from `fastapi`:
 ```python
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 ```
+
+::: fastapi.middleware.access_log.AccessLogMiddleware
+
+It can be imported from `fastapi`:
+
+```python
+from fastapi.middleware.access_log import AccessLogMiddleware
+```
