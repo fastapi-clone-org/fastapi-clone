@@ -1,5 +1,6 @@
 from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError, WebSocketRequestValidationError
+from fastapi.problems import problem_json_response, request_instance
 from fastapi.utils import is_body_allowed_for_status_code
 from fastapi.websockets import WebSocket
 from starlette.exceptions import HTTPException
@@ -31,4 +32,29 @@ async def websocket_request_validation_exception_handler(
 ) -> None:
     await websocket.close(
         code=WS_1008_POLICY_VIOLATION, reason=jsonable_encoder(exc.errors())
+    )
+
+
+async def problem_http_exception_handler(
+    request: Request, exc: HTTPException
+) -> Response:
+    headers = getattr(exc, "headers", None)
+    if not is_body_allowed_for_status_code(exc.status_code):
+        return Response(status_code=exc.status_code, headers=headers)
+    return problem_json_response(
+        status=exc.status_code,
+        detail=exc.detail,
+        instance=request_instance(request),
+        headers=dict(headers) if headers else None,
+    )
+
+
+async def problem_validation_exception_handler(
+    request: Request, exc: RequestValidationError
+) -> JSONResponse:
+    return problem_json_response(
+        status=422,
+        detail="Request validation failed",
+        instance=request_instance(request),
+        errors=list(jsonable_encoder(exc.errors())),
     )
